@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#102b22">
+    <meta
+      name="description"
+      content="Una sorpresa de Navidad hecha con cariño, nieve y un corazón que creció un poquito."
+    >
+    <title>Un regalo con corazón · Navidad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Sacramento&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="content.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient--one" aria-hidden="true"></div>
+    <div class="ambient ambient--two" aria-hidden="true"></div>
+    <div class="snow" id="snow" aria-hidden="true"></div>
+
+    <svg class="art-library" aria-hidden="true" focusable="false">
+      <symbol id="green-pal" viewBox="0 0 340 360">
+        <ellipse cx="174" cy="337" rx="111" ry="14" fill="#061a14" opacity=".28"/>
+        <path d="M91 320c3-47 20-85 47-103 11-8 25-12 40-12 18 0 34 6 45 17 23 23 37 59 43 98H91Z" fill="#7fc544"/>
+        <path d="M125 228c17-18 35-26 54-25 20 1 39 10 54 31l-24 23h-70l-14-29Z" fill="#69af36"/>
+        <path d="M81 144c-5-52 28-91 84-96 59-5 106 28 105 79l-2 35c-2 61-41 101-96 102-54 1-85-39-89-94l-2-26Z" fill="#8bd24e"/>
+        <path d="M101 112c12-29 38-48 70-51 29-3 54 5 71 23-24-7-42-5-59 2-21 9-39 12-82 26Z" fill="#a1e368" opacity=".55"/>
+        <path d="M116 145c12-15 29-20 46-15 10 3 17 9 21 17-17-5-31-4-44 2-9 4-17 3-23-4Z" fill="#efffca"/>
+        <path d="M195 145c11-14 28-18 44-13 9 3 16 8 20 15-17-4-30-3-43 3-8 4-15 2-21-5Z" fill="#efffca"/>
+        <ellipse cx="153" cy="148" rx="5" ry="8" fill="#263a2a"/>
+        <ellipse cx="223" cy="148" rx="5" ry="8" fill="#263a2a"/>
+        <circle cx="155" cy="145" r="1.7" fill="white"/>
+        <circle cx="225" cy="145" r="1.7" fill="white"/>
+        <path d="M175 166c-8 7-13 17-10 23 4 7 19 7 32 1" fill="none" stroke="#548e35" stroke-width="5" stroke-linecap="round"/>
+        <path d="M161 197c13 10 31 10 45-1-10 23-35 29-53 14l8-13Z" fill="#4f7930"/>
+        <path d="M111 178c-10 2-16 8-16 15 0 7 9 11 19 8" fill="none" stroke="#73bd3d" stroke-width="9" stroke-linecap="round"/>
+        <path d="M258 177c13 2 20 8 19 16-1 7-10 10-20 7" fill="none" stroke="#73bd3d" stroke-width="9" stroke-linecap="round"/>
+        <path d="M118 75c9-25 33-40 67-41 35-1 62 10 74 29-20-3-31 3-40 13-13 15-33 17-53 8-17-7-29-11-48-9Z" fill="#d94145"/>
+        <path d="M117 74c22-10 42-5 58 4 17 10 34 9 47-2 9-8 21-14 38-11l4 12c-21-1-27 6-39 15-17 13-39 13-59 3-15-8-29-14-45-9l-4-12Z" fill="#fff9eb"/>
+        <path d="M196 37c9-20 30-27 47-20 19 8 27 26 18 40-9 14-29 18-45 9-13-7-24-18-20-29Z" fill="#d94145"/>
+        <circle cx="245" cy="31" r="9" fill="#fff9eb"/>
+        <path d="M113 296c-24-3-42 6-45 18-3 12 12 20 34 19l42-3-31-34Z" fill="#8bd24e"/>
+        <path d="M252 296c24-3 42 6 45 18 3 12-12 20-34 19l-42-3 31-34Z" fill="#8bd24e"/>
+        <path d="M135 246c16 5 27 14 35 28 8-14 20-23 36-28-6 22-18 37-36 42-17-5-30-20-35-42Z" fill="#c8343c"/>
+        <path d="M171 273c-7-8-20-1-17 8 2 7 11 13 17 18 6-5 15-11 17-18 3-9-10-16-17-8Z" fill="#ef5960"/>
+        <path d="M116 205c8-8 15-11 24-12" fill="none" stroke="#a8e96d" stroke-width="5" stroke-linecap="round"/>
+        <path d="M231 202c8 2 14 7 19 13" fill="none" stroke="#a8e96d" stroke-width="5" stroke-linecap="round"/>
+      </symbol>
+    </svg>
+
+    <div class="garland" aria-hidden="true">
+      <span class="garland__wire"></span>
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Un regalo con corazón, inicio">
+        <span class="wordmark__icon">✳</span>
+        <span>un regalo <em>con corazón</em></span>
+      </a>
+      <div class="progress-wrap" aria-label="Progreso del regalo">
+        <span class="progress-label" id="progress-label">sorpresa 1 de 6</span>
+        <div class="progress-track"><span class="progress-fill" id="progress-fill"></span></div>
+      </div>
+      <span class="topbar__date"><span class="topbar__dot"></span> 24 · 12</span>
+    </header>
+
+    <main id="experience">
+      <section class="scene scene--welcome is-active" data-scene="0" aria-labelledby="welcome-title">
+        <div class="welcome-layout">
+          <div class="welcome-copy">
+            <p class="eyebrow"><span class="eyebrow__star">✳</span> una sorpresa de Navidad <span class="eyebrow__star">✳</span></p>
+            <h1 id="welcome-title">¡Ho, ho, ho!<br><span>Parece que alguien</span><br>tiene una sorpresa.</h1>
+            <p class="welcome-lede">Este regalo no viene envuelto en papel, pero está hecho con <em>muchísimo cariño.</em> <span aria-hidden="true">💚</span></p>
+            <button class="button button--primary" data-action="next">
+              Abrir mi regalito <span aria-hidden="true">🎁</span>
+              <span class="button__shine" aria-hidden="true"></span>
+            </button>
+            <p class="tiny-note"><span aria-hidden="true">✦</span> Hecho especialmente para ti <span aria-hidden="true">✦</span></p>
+          </div>
+          <div class="welcome-art" aria-hidden="true">
+            <span class="orbit orbit--one"></span><span class="orbit orbit--two"></span>
+            <span class="art-star art-star--one">✦</span><span class="art-star art-star--two">✧</span>
+            <span class="art-star art-star--three">✦</span>
+            <div class="art-halo"></div>
+            <svg class="pal pal--welcome"><use href="#green-pal"></use></svg>
+            <span class="speech-bubble">¿Para mí? <span>♥</span></span>
+            <span class="snow-globe-base"></span>
+          </div>
+          <span class="welcome-decoration welcome-decoration--left" aria-hidden="true">✧</span>
+          <span class="welcome-decoration welcome-decoration--right" aria-hidden="true">❄</span>
+        </div>
+        <div class="welcome-bottom"><span>desliza para descubrir la magia</span><span class="scroll-arrow" aria-hidden="true">⌄</span></div>
+      </section>
+
+      <section class="scene" data-scene="1" aria-labelledby="countdown-title" hidden>
+        <div class="scene-heading">
+          <p class="eyebrow"><span class="eyebrow__star">✳</span> el momento más mágico <span class="eyebrow__star">✳</span></p>
+          <h2 id="countdown-title">La Navidad está <span>en camino</span></h2>
+          <p>Ya casi llega esa noche que huele a abrazos, luces y algo rico recién hecho.</p>
+        </div>
+        <div class="countdown-card">
+          <div class="countdown-card__scene" aria-hidden="true">
+            <div class="countdown-moon"></div>
+            <span class="countdown-star countdown-star--one">✦</span><span class="countdown-star countdown-star--two">✧</span>
+            <div class="little-tree little-tree--one"><i></i><i></i><i></i><b>✦</b></div>
+            <div class="little-tree little-tree--two"><i></i><i></i><i></i><b>✦</b></div>
+            <div class="countdown-hill"></div>
+            <span class="countdown-snowman"><i></i><b>♥</b></span>
+          </div>
+          <div class="countdown-content">
+            <span class="date-pill"><span>✦</span> 24 de diciembre <span>✦</span></span>
+            <p class="countdown-caption" id="countdown-caption">Falta poquito para la magia...</p>
+            <div class="countdown" role="timer" aria-label="Cuenta regresiva para Navidad">
+              <div class="countdown__unit"><span id="days">00</span><small>días</small></div>
+              <span class="countdown__colon" aria-hidden="true">:</span>
+              <div class="countdown__unit"><span id="hours">00</span><small>horas</small></div>
+              <span class="countdown__colon" aria-hidden="true">:</span>
+              <div class="countdown__unit"><span id="minutes">00</span><small>minutos</small></div>
+              <span class="countdown__colon" aria-hidden="true">:</span>
+              <div class="countdown__unit"><span id="seconds">00</span><small>segundos</small></div>
+            </div>
+            <p class="arrived-message" id="arrived-message" hidden>¡Feliz Navidad! 🎄💚 Llegó el día de descubrir tu sorpresa.</p>
+            <p class="countdown-footnote">Mientras llega, hay algo que quiero contarte…</p>
+          </div>
+        </div>
+        <div class="scene-actions"><button class="button button--quiet" data-action="back">Volver</button><button class="button button--primary" data-action="next">Seguir la magia <span aria-hidden="true">→</span></button></div>
+      </section>
+
+      <section class="scene" data-scene="2" aria-labelledby="heart-title" hidden>
+        <div class="heart-layout">
+          <div class="heart-art">
+            <div class="heart-art__halo"></div>
+            <span class="heart-sparkle heart-sparkle--one">✦</span><span class="heart-sparkle heart-sparkle--two">✧</span>
+            <span class="heart-sparkle heart-sparkle--three">✦</span>
+            <svg class="pal pal--heart" role="img" aria-label="Un personaje verde navideño sostiene un corazón brillante"><use href="#green-pal"></use></svg>
+            <span class="big-heart" aria-hidden="true">♥</span>
+            <span class="heart-glow" aria-hidden="true"></span>
+          </div>
+          <div class="heart-copy">
+            <p class="eyebrow"><span class="eyebrow__star">✳</span> una confesión gruñona <span class="eyebrow__star">✳</span></p>
+            <h2 id="heart-title">El corazón más<br><span>gruñoncito</span></h2>
+            <p class="heart-message">Dicen que el Grinch tenía un corazón demasiado pequeño... Pero a veces llegan personas que hacen que hasta el corazón más gruñón <em>crezca un poquito más.</em> <span aria-hidden="true">❤️</span></p>
+            <span class="handwritten heart-signoff">Y tú sabes hacer eso.</span>
+            <div class="scene-actions scene-actions--left"><button class="button button--quiet" data-action="back">Volver</button><button class="button button--primary" data-action="next">¿Qué sigue? <span aria-hidden="true">→</span></button></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene" data-scene="3" aria-labelledby="gift-title" hidden>
+        <div class="scene-heading">
+          <p class="eyebrow"><span class="eyebrow__star">✳</span> hecho con cariño <span class="eyebrow__star">✳</span></p>
+          <h2 id="gift-title">Hay algo que quiero <span>regalarte...</span></h2>
+          <p>¿Te atreves a descubrirlo?</p>
+        </div>
+        <div class="gift-stage">
+          <span class="gift-spark gift-spark--one">✦</span><span class="gift-spark gift-spark--two">✧</span>
+          <span class="gift-spark gift-spark--three">✦</span><span class="gift-spark gift-spark--four">✧</span>
+          <button class="gift-box" id="gift-box" aria-label="Abrir la caja de regalo">
+            <span class="gift-box__lid"><span class="gift-bow"></span></span>
+            <span class="gift-box__body"><span class="gift-box__ribbon"></span><span class="gift-box__heart">♥</span></span>
+            <span class="gift-box__shadow"></span>
+          </button>
+          <p class="gift-hint" id="gift-hint">Toca la cajita para abrirla <span aria-hidden="true">↗</span></p>
+          <div class="letter-preview" id="letter-preview" hidden aria-live="polite">
+            <span class="letter-preview__seal" aria-hidden="true">♥</span>
+            <p class="handwritten">Una cartita, solo para ti...</p>
+            <button class="button button--primary" data-action="reveal-letter">Leer mi carta <span aria-hidden="true">✉</span></button>
+          </div>
+        </div>
+        <div class="scene-actions"><button class="button button--quiet" data-action="back">Volver</button></div>
+      </section>
+
+      <section class="scene scene--letter" data-scene="4" aria-labelledby="letter-title" hidden>
+        <div class="scene-heading scene-heading--compact">
+          <p class="eyebrow"><span class="eyebrow__star">✳</span> una cartita para ti <span class="eyebrow__star">✳</span></p>
+          <h2 id="letter-title">Palabras que vienen <span>del corazón</span></h2>
+        </div>
+        <article class="letter-card" id="letter-card">
+          <span class="letter-card__corner letter-card__corner--tl" aria-hidden="true">✦</span>
+          <span class="letter-card__corner letter-card__corner--tr" aria-hidden="true">❧</span>
+          <span class="letter-card__corner letter-card__corner--bl" aria-hidden="true">❧</span>
+          <span class="letter-card__corner letter-card__corner--br" aria-hidden="true">✦</span>
+          <div class="letter-card__top"><span>24 ✦ 12</span><span>para alguien especial</span><span>✦</span></div>
+          <div class="letter-card__content" id="letter-content"></div>
+          <div class="letter-card__footer"><span class="handwritten">Con muchísimo cariño</span><span class="letter-heart" aria-hidden="true">♥</span></div>
+        </article>
+        <div class="scene-actions"><button class="button button--quiet" data-action="back">Volver</button><button class="button button--primary" data-action="next">Nuestros recuerdos <span aria-hidden="true">→</span></button></div>
+      </section>
+
+      <section class="scene" data-scene="5" aria-labelledby="memories-title" hidden>
+        <div class="scene-heading scene-heading--memories">
+          <p class="eyebrow"><span class="eyebrow__star">✳</span> pequeños grandes momentos <span class="eyebrow__star">✳</span></p>
+          <h2 id="memories-title">Un rinconcito de <span>recuerdos</span></h2>
+          <p>Cada momento bonito merece quedarse un poquito más. <span class="photo-hint">Puedes añadir tus fotos tocando cada imagen.</span></p>
+        </div>
+        <div class="memory-grid" id="memory-grid"></div>
+        <p class="memory-status" id="memory-status" role="status" hidden></p>
+        <div class="scene-actions"><button class="button button--quiet" data-action="back">Volver</button><button class="button button--primary" data-action="next">Una última sorpresa <span aria-hidden="true">→</span></button></div>
+      </section>
+
+      <section class="scene scene--final" data-scene="6" aria-labelledby="final-title" hidden>
+        <div class="final-fireworks" aria-hidden="true"><span>✴</span><span>✦</span><span>✴</span><span>✧</span><span>✦</span><span>✴</span></div>
+        <div class="final-content">
+          <p class="eyebrow"><span class="eyebrow__star">✳</span> con todo mi cariño <span class="eyebrow__star">✳</span></p>
+          <h2 id="final-title">Tal vez el Grinch robó la Navidad...<br><span>Pero yo solo quería regalarte</span><br>un pedacito de la mía. <span class="final-heart">💚</span></h2>
+          <p class="final-greeting">¡Feliz Navidad! <span>🎄❤️</span></p>
+          <button class="button button--light" data-action="restart">Volver a ver mi regalito <span aria-hidden="true">↺</span></button>
+        </div>
+        <div class="final-art" aria-hidden="true">
+          <div class="final-tree">
+            <span class="tree-star">★</span><i class="tree-layer tree-layer--one"></i><i class="tree-layer tree-layer--two"></i><i class="tree-layer tree-layer--three"></i>
+            <b class="tree-trunk"></b><span class="tree-light tree-light--one"></span><span class="tree-light tree-light--two"></span><span class="tree-light tree-light--three"></span>
+            <span class="tree-light tree-light--four"></span><span class="tree-light tree-light--five"></span><span class="tree-light tree-light--six"></span>
+          </div>
+          <svg class="pal pal--final"><use href="#green-pal"></use></svg>
+          <span class="floating-heart floating-heart--one">♥</span><span class="floating-heart floating-heart--two">♥</span>
+          <span class="floating-heart floating-heart--three">♥</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><span>hecho con <span class="footer-heart">♥</span> y un poquito de magia</span><span class="footer-stars">✦ &nbsp; ✧ &nbsp; ✦</span></footer>
+  </body>
+</html>
