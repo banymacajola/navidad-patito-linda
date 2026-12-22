@@ -24,14 +24,15 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload website files
+      - name: Prepare website files
+        run: |
+          mkdir -p dist/assets
+          cp index.html styles.css script.js content.js dist/
+          cp assets/cover-grinch.jpg dist/assets/
+      - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: |
-            index.html
-            styles.css
-            script.js
-            content.js
+          path: dist
 
   deploy:
     environment:

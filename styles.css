@@ -122,7 +122,7 @@ main { position: relative; z-index: 1; min-height: calc(100vh - 143px); }
 .orbit { position: absolute; width: min(93%, 460px); aspect-ratio: 1; border: 1px solid rgba(236,215,161,.11); border-radius: 50%; }
 .orbit--two { width: min(72%, 352px); border-color: rgba(236,215,161,.1); }
 .pal { position: relative; z-index: 1; overflow: visible; filter: drop-shadow(0 21px 20px rgba(0,0,0,.22)); }
-.welcome-tree-art { position: relative; z-index: 1; width: min(88%, 360px); margin-top: 22px; overflow: visible; filter: drop-shadow(0 21px 20px rgba(0,0,0,.22)); animation: pal-float 4s ease-in-out infinite; }
+.welcome-image { position: relative; z-index: 1; display: block; width: min(84%, 340px); aspect-ratio: 1; margin-top: 22px; border: 2px solid rgba(232,201,133,.7); border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 8px rgba(255,248,233,.035), 0 21px 35px rgba(0,0,0,.26); animation: pal-float 4s ease-in-out infinite; }
 @keyframes pal-float { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-9px) rotate(1deg); } }
 .art-star { position: absolute; z-index: 2; color: var(--gold); animation: star-pulse 3s ease-in-out infinite; }
 .art-star--one { top: 17%; left: 22%; font-size: 20px; }
@@ -325,7 +325,7 @@ main { position: relative; z-index: 1; min-height: calc(100vh - 143px); }
   .welcome-lede em { font-size: 15px; }
   .tiny-note { margin-top: 13px; font-size: 8px; }
   .welcome-art { min-height: 250px; margin-top: -3px; }
-  .welcome-tree-art { width: min(74%, 275px); margin-top: 20px; }
+  .welcome-image { width: min(74%, 275px); margin-top: 20px; }
   .art-halo { width: min(66%, 270px); }.orbit { width: min(78%, 320px); }.orbit--two { width: min(62%, 255px); }
   .speech-bubble { top: 9%; right: 11%; padding: 8px 11px; font-size: 11px; }
   .art-star--one { top: 12%; left: 18%; }.art-star--two { top: 24%; right: 12%; }
